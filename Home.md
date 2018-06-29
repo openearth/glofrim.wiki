@@ -2,6 +2,8 @@ Great that you're here!
 
 Welcome to the **GLOFRIM** wiki!
 
+# Introduction
+
 **GLOFRIM** is a globally applicable framework for integrated hydrologic-hydrodynamic modelling. Sounds pretty complicated? Then let's just say it provides you a tool allowing for the coupling of different models with each other.
 In the current version, the coupling is
 a) spatially explicit: grids are coupled on a cell-to-cell basis
@@ -21,6 +23,8 @@ The current stable version (to be found here: https://doi.org/10.5281/zenodo.597
 All other code found here on GitHub is still under active development and thus should be treated carefully - we do not recommend unsupervised use at the moment.
 
 In the subsequent chapters, we will provide more information on **GLOFRIM** and explain the steps required to establish the spatially explicit and online coupling.
+
+# Liability, Warranty, and Referencing
 
 If you use any part of **GLOFRIM**, please be aware that we do not take any liability from its use and provide no warranty on model results. Also, include proper reference to the model code if you use any **GLOFRIM** functionality.
 
