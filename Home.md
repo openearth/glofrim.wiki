@@ -17,12 +17,11 @@ The currently supported hydrodynamic models are:
 2. _Delft3D Flexible Mesh_: a multi-purpose 1D-2D hydrodynamic model by Kernkamp et al. (2012).
 3. _LISFLOOD-FP_: a well reknowned large-scale hydrodynamic model with sub-grid functionality by Bates et al. (2010).
 
-Please note that the current stable version (to be found here: https://doi.org/10.5281/zenodo.597107) contains only models _PCR-GLOBWB_, _Delft3D Flexible Mesh_, and _LISFLOOD-FP_.
+The current stable version (to be found here: https://doi.org/10.5281/zenodo.597107) contains only models _PCR-GLOBWB_, _Delft3D Flexible Mesh_, and _LISFLOOD-FP_.
 All other code found here on GitHub is still under active development and thus should be treated carefully - we do not recommend unsupervised use at the moment.
 
 In the subsequent chapters, we will provide more information on **GLOFRIM** and explain the steps required to establish the spatially explicit and online coupling.
 
-If you use any part of **GLOFRIM**, please be aware that we do not take any liability from its use and provide no warranty on model results.
+If you use any part of **GLOFRIM**, please be aware that we do not take any liability from its use and provide no warranty on model results. Also, include proper reference to the model code if you use any **GLOFRIM** functionality.
 
-Even with **GLOFRIM** being a openly available model, please be so kind to cite it accordingly when using any part of it:
 _Hoch, J. M., Neal, J. C., Baart, F., van Beek, R., Winsemius, H. C., Bates, P. D., and Bierkens, M. F. P.: GLOFRIM v1.0 – A globally applicable computational framework for integrated hydrological–hydrodynamic modelling, Geosci. Model Dev., 10, 3913-3929, https://doi.org/10.5194/gmd-10-3913-2017, 2017._
